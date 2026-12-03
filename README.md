@@ -12,7 +12,6 @@
 
 </div>
 
-<!--
 <table width="100%">
 <tr>
 <td width="65%" valign="top">
@@ -37,7 +36,6 @@ I am **Marugani Reddi Sekhar**, a software developer and technology builder focu
 </td>
 </tr>
 </table>
--->
 
 ---
 
